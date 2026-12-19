@@ -20,7 +20,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
       - name: Setup Java 17 (Temurin)
         uses: actions/setup-java@v4
@@ -32,7 +31,7 @@ jobs:
         uses: android-actions/setup-android@v3
 
       - name: Install Node dependencies
-        run: npm ci || npm install
+        run: npm install
 
       - name: Build web assets
         run: npm run build
