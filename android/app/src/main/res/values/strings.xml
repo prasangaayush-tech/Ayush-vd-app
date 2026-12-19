@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AYUSH VD</string>
+    <string name="title_activity_main">AYUSH VD</string>
+    <string name="package_name">com.apayush.ayushvd</string>
+    <string name="custom_url_scheme">com.apayush.ayushvd</string>
+</resources>

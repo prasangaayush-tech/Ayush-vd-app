@@ -1,0 +1,11 @@
+{
+  "appId": "com.apayush.ayushvd",
+  "appName": "AYUSH VD",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

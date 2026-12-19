@@ -1,0 +1,6 @@
+{
+  "name": "AYUSH VD",
+  "description": "Installable social media video and audio downloader PWA for TikTok, Instagram, Facebook, YouTube, and direct media URLs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
